@@ -1,4 +1,6 @@
 // RAUF × LUCIFER MD BOT website — support contacts. Fill what you have; empty items are hidden.
+// Bot server (panel) ka public HTTPS address — isse pairing page "Get pairing code" button chalega
+window.PAIR_API_BASE = "https://tanning-mankind-trapdoor.ngrok-free.dev";
 // Examples:  email: "you@gmail.com"   telegram: "yourusername"   github: "yourname"
 //            channel: "https://whatsapp.com/channel/XXXX"   whatsapp: "919876543210"
 window.SITE = {
