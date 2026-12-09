@@ -5,7 +5,7 @@ window.SITE = {
   email: "Rauflabs123@gmail.com",
   email2: "Raauflagacy@Gmail.com",
   telegram: "Next_DYS",
-  github: "",
+  github: "raufzen",
   channel: "https://whatsapp.com/channel/0029Vb8cNk517EmmKv2wW41n",
   whatsapp: "919103902586",
   instagram: "",
