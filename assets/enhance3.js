@@ -1,5 +1,5 @@
 /* =====================================================================
-   RAUF × LUCIFER MD BOT - enhance3.js   (Style Studio + visual effects)
+   RAUFZEN MD BOT - enhance3.js   (Style Studio + visual effects)
    Extra themes, accent colour, live backgrounds (stars / particles / matrix / aurora / snow),
    cursor glow, click sparkles, confetti on copy, magnetic buttons, page fade, number counters,
    font / corner / density / contrast options, announcement strip.

@@ -1,5 +1,5 @@
 /* =====================================================================
-   RAUF × LUCIFER MD BOT - enhance2.js
+   RAUFZEN MD BOT - enhance2.js
    Second extra layer (site.js / pair.js / API code are NOT modified).
    Stability : offline + server notice, error guard, offline cache (service worker), install as app
    Visitors  : favourites + recent commands, command of the day, shortcuts (?), reading bar,

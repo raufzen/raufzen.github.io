@@ -1,5 +1,5 @@
-/* RAUF × LUCIFER MD BOT - offline cache. Network first, so visitors always get the newest files when online. API calls are never cached. */
-const V = 'kob-v2';
+/* RAUFZEN MD BOT - offline cache. Network first, so visitors always get the newest files when online. API calls are never cached. */
+const V = 'raufzen-v3';
 const CORE = ['/', '/pair', '/commands', '/docs', '/support', '/assets/site.css', '/assets/site.js', '/assets/pair.js', '/assets/enhance.css', '/assets/enhance.js', '/assets/enhance2.css', '/assets/enhance2.js', '/assets/enhance3.css', '/assets/enhance3.js', '/assets/commands-data.js', '/site-config.js'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(V).then(c => Promise.all(CORE.map(u => c.add(u).catch(() => {})))).then(() => self.skipWaiting()));

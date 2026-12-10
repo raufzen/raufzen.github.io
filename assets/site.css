@@ -359,7 +359,7 @@ html[data-theme=frost] .tick div{color:var(--blue)}
 .srf{border:1px solid var(--line);background:var(--ink2);color:var(--text);border-radius:99px;padding:4px 11px;font:600 12px 'DM Sans',sans-serif;cursor:pointer}.srf:hover{border-color:var(--cyan)}.srf.spin{opacity:.6}
 .spick .ci .n{display:flex;align-items:center}
 
-/* ===== RAUF × LUCIFER MD BOT OS virtual phone ===== */
+/* ===== RAUFZEN MD BOT OS virtual phone ===== */
 .os{--rx:0deg;--ry:0deg;position:relative;width:min(310px,84vw);aspect-ratio:310/640;margin:0 auto;transform:perspective(1300px) rotateX(var(--rx)) rotateY(var(--ry));transition:transform .25s ease-out;filter:drop-shadow(0 50px 60px color-mix(in srgb,var(--blue) 35%,#000))}
 .os::before{content:"";position:absolute;inset:-34px;z-index:-1;background:radial-gradient(closest-side,color-mix(in srgb,var(--cyan) 38%,transparent),transparent 72%);filter:blur(24px);animation:osglow 5s ease-in-out infinite alternate}
 @keyframes osglow{from{opacity:.55;transform:scale(.96)}to{opacity:1;transform:scale(1.04)}}

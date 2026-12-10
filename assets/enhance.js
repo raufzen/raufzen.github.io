@@ -1,5 +1,5 @@
 /* =====================================================================
-   RAUF × LUCIFER MD BOT - enhance.js
+   RAUFZEN MD BOT - enhance.js
    Extra layer on top of site.js (site.js / pair.js are NOT modified and no API call is made here).
    - Animation ON/OFF switch + Level slider (saved in the browser)
    - Keeps the page vertical-only (safety net for horizontal scroll)

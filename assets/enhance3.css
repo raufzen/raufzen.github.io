@@ -1,4 +1,4 @@
-/* RAUF × LUCIFER MD BOT - enhance3.css (Style Studio + effects; site.css untouched) */
+/* RAUFZEN MD BOT - enhance3.css (Style Studio + effects; site.css untouched) */
 .e3-fx{position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:min(1,calc(var(--fx,1)*1))}
 html.e-off .e3-fx{opacity:.5}
 .e3-cur{position:fixed;left:0;top:0;width:320px;height:320px;border-radius:50%;pointer-events:none;z-index:1;opacity:0;transition:opacity .3s;background:radial-gradient(circle,color-mix(in srgb,var(--cyan) 22%,transparent),transparent 65%);mix-blend-mode:screen;will-change:transform}

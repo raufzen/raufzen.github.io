@@ -1,4 +1,4 @@
-/* RAUF × LUCIFER MD BOT - enhance2.css (second extra layer; site.css untouched) */
+/* RAUFZEN MD BOT - enhance2.css (second extra layer; site.css untouched) */
 /* reading bar */
 .e2-prog{position:fixed;left:0;top:0;right:0;height:3px;z-index:140;transform:scaleX(0);transform-origin:0 50%;background:linear-gradient(90deg,var(--blue),var(--cyan));pointer-events:none;transition:transform .12s linear}
 /* text size */
